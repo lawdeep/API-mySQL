@@ -1,0 +1,57 @@
+:root {
+  --board-bg: #fdfaf3;
+  --board-bg-alt: #ffffff;
+  --flap-card: #ffffff;
+  --flap-card-dim: #fbf3de;
+  --ink: #24291f;
+  --ink-soft: #837c68;
+  --amber: #e8901c;
+  --amber-dim: #f6c877;
+  --amber-tint: #fff4e0;
+  --done-green: #3f9d5c;
+  --cancel-red: #d95048;
+  --rail: #ead9b4;
+
+  --font-display: 'Oswald', 'Arial Narrow', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 50% -10%, #fffaf0 0%, var(--board-bg) 60%),
+    repeating-linear-gradient(
+      0deg,
+      rgba(232, 144, 28, 0.035) 0px,
+      rgba(232, 144, 28, 0.035) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+  color: var(--ink);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
